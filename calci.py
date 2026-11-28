@@ -50,13 +50,13 @@ while True:
     num2=input('Enter a second number:')
     select(num1,num2)
     ch = input('Do you still want to continue (Y/N):')
-    if ch == 'n' or ch == 'N':
+    if ch.strip().lower() in ("n", "no"):
         print()
         print('     -----------    ')
         print('    | thank you |   ')
         print('     -----------    ')
         break
-    elif ch == 'y' or ch == 'Y':
+    elif ch.strip().lower() in ("y", "yes"):
         True
     else:
         print('Invalid')
