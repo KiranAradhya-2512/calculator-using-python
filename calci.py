@@ -1,16 +1,21 @@
 def addition(a,b):
+    print()
     return a + b
 
 def subtraction(a,b):
+    print()
     return a - b
 
 def multiplication(a,b):
+    print()
     return a * b
 
 def division(a,b):
     if b== 0:
+        print()
         return 'invalid'
     else:
+        print()
         return a / b
         
 
@@ -21,13 +26,15 @@ def select(a,b):
             a = float(a)
             b = float(b)
         else:
-            print("invalid")
+            print()
+            print("INVALID")
             return    
     else:
-        print("invalid")
+        print()
+        print("INVALID")
         return
     global s
-    s = input('addition=1 \n subtraction=2 \n multiplication=3 \n division=4 \n choose an operator (1/2/3/4):')
+    s = input('ADDITION=1 \n SUBTRACTION=2 \n MULTIPLICATION=3 \n DIVISION=4 \n CHOOSE AN OPERATOR (1/2/3/4):')
     if s == '1':
         print(addition(a,b))
         
@@ -41,23 +48,31 @@ def select(a,b):
         print(division(a,b))
         
     else:
-        print('choose correct operator:')
+        print('CHOOSE CORRECT OPERATOR:')
         return
 
+print(' ===============================================================================================')
+print('|                    THIS IS A CALCULATOR WHICH PERFORMS ONLY ON TWO NUMBERS                    |')
+print(' ===============================================================================================')
+
 while True:
+    print()
+    num1=input('ENTER FIRST NUMBER:')
+    print()
+    num2=input('ENTER SECOND NUMBER:')
+    print()
     
-    num1=input('Enter a first number:')
-    num2=input('Enter a second number:')
     select(num1,num2)
-    ch = input('Do you still want to continue (Y/N):')
+    print()
+    ch = input('DO YOU STILL WANT TO CONTINUE (Y/N):')
     if ch.strip().lower() in ("n", "no"):
         print()
         print('     -----------    ')
-        print('    | thank you |   ')
+        print('    | ThAnK yOu |   ')
         print('     -----------    ')
         break
     elif ch.strip().lower() in ("y", "yes"):
         True
     else:
-        print('Invalid')
+        print('INVALID')
         break
